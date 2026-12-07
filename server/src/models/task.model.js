@@ -9,6 +9,10 @@ const attachmentSchema = new mongoose.Schema({
         type: String,
         required: true
     },
+    publicId: {
+        type: String,
+        required: true
+    },
     mimeType: {
         type: String,
         enum: ['image/png', 'image/jpeg'],
